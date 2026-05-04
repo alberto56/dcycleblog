@@ -146,11 +146,3 @@ A few notes:
 * We could still tweak this a bit, for example it might be interesting to maintain an image based on mcr.microsoft.com/playwright:v1.59.1-noble, for example, with @playwright/test preinstalled
 
 Regarding the use of different browsers, this is an interesting idea, although I'm not against just testing on Chromium if it means more speed and simplicity, at least for certain projects.
-
-
-
-
-
-
-
-Let's start by running
