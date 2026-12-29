@@ -7,6 +7,7 @@ permalink: /blog/typical-update-script/
 redirect_from:
   - /blog/26/
   - /node/26/
+redirect_path: /blog/26/typical-update-script/
 ---
     SITE=mysite
     drush vset maintenance_mode 1

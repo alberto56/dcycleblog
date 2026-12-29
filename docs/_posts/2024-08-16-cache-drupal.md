@@ -10,6 +10,7 @@ permalink: /blog/2024-08-16/cache-drupal/
 redirect_from:
   - /blog/2024-08-16/
   - /node/2024-08-16/
+redirect_to_fr: true
 ---
 
 Si vous avez un site Drupal en production et que vos tables de base données débutant par `cache_` sont trop volumineuses, cet article examinera comment vous pouvez limiter leur taille.

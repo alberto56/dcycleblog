@@ -10,6 +10,7 @@ permalink: /blog/2024-06-19/gtm-sous-domaines/
 redirect_from:
   - /blog/2024-06-19/
   - /node/2024-06-19/
+redirect_to_fr: true
 ---
 
 C'est quoi GTM?

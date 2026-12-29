@@ -7,6 +7,7 @@ permalink: /blog/reverting-your-feature-hookupdaten/
 redirect_from:
   - /blog/29/
   - /node/29/
+redirect_path: /blog/29/reverting-your-feature-hookupdaten/
 ---
 /**
  * Revert the feature for stm_nav

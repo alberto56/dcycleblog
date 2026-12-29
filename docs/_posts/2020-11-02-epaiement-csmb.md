@@ -7,6 +7,7 @@ permalink: /blog/2020-11-02/epaiement-csmb/
 redirect_from:
   - /blog/2020-11-02/
   - /node/2020-11-02/
+redirect_to_fr: true
 ---
 L'école secondaire de mes enfants, Monseigneur Richard, utilise le service https://epaiement.csmb.qc.ca pour remplir les cartes étudiantes. Le service fonctionne bien depuis des années mais ce soir, en faisant une transaction, le système m'a indiqué que mon compte a été crédité de 0$. J'ai donc essayé de nouveau deux fois et chaque fois mon compte a été crédité de 0$.
 

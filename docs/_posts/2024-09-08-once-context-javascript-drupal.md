@@ -10,6 +10,7 @@ permalink: /blog/2024-09-08/once-context-javascript-drupal/
 redirect_from:
   - /blog/2024-09-08/
   - /node/2024-09-08/
+redirect_to_fr: true
 ---
 
 Si nous voulons ajouter un comportement à un élément du DOM dans Drupal, il peut être utile de comprendre comment `once()` et `context` fonctionnent.

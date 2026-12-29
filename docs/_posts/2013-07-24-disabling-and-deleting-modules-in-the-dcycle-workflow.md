@@ -7,6 +7,7 @@ permalink: /blog/disabling-and-deleting-modules-dcycle-workflow/
 redirect_from:
   - /blog/18/
   - /node/18/
+redirect_path: /blog/18/disabling-and-deleting-modules-dcycle-workflow/
 ---
 In the dev-stage-prod workflow defined by Dcycle,
 

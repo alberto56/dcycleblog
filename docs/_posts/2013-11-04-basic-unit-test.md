@@ -9,6 +9,7 @@ permalink: /blog/basic-unit-test/
 redirect_from:
   - /blog/37/
   - /node/37/
+redirect_path: /blog/37/basic-unit-test/
 ---
 
 **Edit, this blog post is deprecated, see [blog.dcycle.com/unit](https://blog.dcycle.com/unit) instead!**

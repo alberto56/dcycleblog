@@ -9,6 +9,7 @@ permalink: /blog/enable-theme/
 redirect_from:
   - /blog/31/
   - /node/31/
+redirect_path: /blog/31/enable-theme/
 ---
     <?php
     theme_enable(array('mytheme'));
