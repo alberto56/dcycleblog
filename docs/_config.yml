@@ -4,13 +4,11 @@ description: Drupal automated tests, continuous integration
 github_repo_url: https://github.com/alberto56/dcycleblog
 url: http://blog.dcycle.com
 baseurl: ""
-paginate_path: "blog/page:num/"
 permalink: blog/:title/
 
 markdown: kramdown
 highlighter: rouge
-plugins: [jekyll-paginate, jekyll-redirect-from]
-paginate: 50
+plugins: [jekyll-redirect-from]
 
 navigation:
  - title: Blog

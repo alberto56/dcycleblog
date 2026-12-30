@@ -1,17 +1,7 @@
 ---
-layout: default
 title: Dcycle Blog Posts
+redirect_to: https://www.dcycle.com/en/blog/
+redirect_from:
+  - /blog/page2/
+  - /blog/page3/
 ---
-
-<div class="home" id="home">
-  <h1 class="pageTitle">Recent Posts</h1>
-  <ul class="posts noList">
-    {% for post in site.tags.blog %}
-      <li>
-        <span class="date">{{ post.date | date: '%B %d, %Y' }}</span>
-        <h3><a class="post-link" href="{{ post.url | prepend: site.baseurl }}">{{ post.title }}</a></h3>
-        <p class="description">{% if post.description %}{{ post.description | strip_html | strip_newlines | truncate: 250 }}{% else %}{{ post.content | strip_html | strip_newlines | truncate: 250 }}{% endif %}</p>
-      </li>
-    {% endfor %}
-  </ul>
-</div>
